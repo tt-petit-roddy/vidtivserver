@@ -58,6 +58,11 @@ return [
 
     'asset_url' => env('ASSET_URL'),
 
+    'vidtiv_default_user' => [
+        'email' => env('VIDTIV_DEFAULT_USER_EMAIL', 'hamadouawal6@gmail.com'),
+        'password' => env('VIDTIV_DEFAULT_USER_PASSWORD'),
+    ],
+
     /*
     |--------------------------------------------------------------------------
     | Application Timezone

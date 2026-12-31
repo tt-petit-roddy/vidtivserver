@@ -31,4 +31,13 @@ return [
         'region' => env('AWS_DEFAULT_REGION', 'us-east-1'),
     ],
 
+    'vtv' => ['url' => env('VTV_API_URL')],
+
+    'mxi' => [
+        'url'    => env('MXI_API_URL'),
+        'user'   => env('MXI_USER_ID'),
+        'device' => env('MXI_DEVICE_ID'),
+        'token'  => env('MXI_API_TOKEN'),
+    ],
+
 ];

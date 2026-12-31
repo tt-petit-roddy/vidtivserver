@@ -35,6 +35,13 @@ return [
 
     'connections' => [
 
+        'vtv_store' => [
+            'driver' => 'sqlite',
+            'database' => env('VTV_STORE_DATABASE') ?: storage_path('app/vtv.sqlite'),
+            'prefix' => '',
+            'foreign_key_constraints' => true,
+        ],
+
         'sqlite' => [
             'driver' => 'sqlite',
             'url' => env('DATABASE_URL'),
